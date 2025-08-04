@@ -1,0 +1,4 @@
+record_id,member_id,book_id,borrow_date,return_date,status
+1,1,1,2025-08-01,2025-08-10,Returned
+2,2,2,2025-08-02,NULL,Borrowed
+3,3,3,2025-08-03,2025-08-12,Returned
